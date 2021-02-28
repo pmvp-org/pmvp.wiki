@@ -10,6 +10,6 @@ Have you ever built a product where data must be stored persistently and accesse
 
 Have you ever needed to present a list of options to a user for selection? Yep. PMVP is made for you. It offers composable tools to enable and empower engineers to build simple consistent experiences for their users. We leverage the awesome power of constrained generics to deliver a concise API to support the majority of your user interaction requirements.
 
-Why is PMVP?
+# Why is PMVP?
 
 After reinventing the wheel a few hundred times, the authors decided to take a radical approach to opinionated architectural frameworks and craft a simple set of tools to make mobile engineering easier for everyone. Originally built in RxJava/RxSwift in 2018, this toolkit was modernized in 2019 to support Kotlin Multiplatform. As new standards have emerged with implementations in pure Kotlin, we have done our best to stay ahead of the surge, adapting PMVP to support a wide range of use cases as the community evolves.
